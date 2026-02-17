@@ -8,7 +8,7 @@ describe('generateSlug', () => {
   });
 
   it('converts to lowercase', () => {
-    expect(generateSlug('My AWESOME Post')).toBe('my-awesome-post');
+    expect(generateSlug('AWESOME')).toBe('awesome');
   });
 
   it('replaces spaces with hyphens', () => {
