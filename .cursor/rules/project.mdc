@@ -1,0 +1,16 @@
+---
+description: Project conventions for the SEO Slug Generator utility library
+globs: **/*
+---
+
+# Project Conventions
+
+This is a JavaScript utility library. Tests use Jest.
+
+- Source code lives in `src/`
+- Test files live in `src/__tests__/`
+- Follow CommonJS module format (`require`/`module.exports`)
+- Follow the existing test patterns for style and assertion format
+- Use `describe` blocks to group tests by function
+- Use descriptive `it` block names that explain the expected behavior
+- Test both happy paths and edge cases

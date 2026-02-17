@@ -1,0 +1,18 @@
+{
+  "name": "seo-slug-generator",
+  "version": "1.0.0",
+  "description": "A utility library for generating SEO-friendly URL slugs",
+  "main": "src/slugify.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [
+    "seo",
+    "slug",
+    "url"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
